@@ -1,6 +1,6 @@
 # Phishing & brand impersonation
 
-125 domains · average threat score 73/100 · generated 2026-11-21
+125 domains · average threat score 73/100 · updated 2026-12-14
 
 Status: Online 16 · Parked 5 · No website 6 · No address 3 · DNS error 4 · Not resolving 20 · Suspended 20 · Gone 51
 
@@ -39,7 +39,7 @@ Status: Online 16 · Parked 5 · No website 6 · No address 3 · DNS error 4 · 
 | `cvswe.store` | Possible CVS brand lookalike shop, offline _(low confidence)_ | Gone | 60 | Low | – | – | – |
 | `de-laatste-herinnering.info` | Dutch "last reminder" payment phishing _(medium confidence)_ | Gone | 60 | Low | – | – | – |
 | `de-laatste-reminder.info` | Dutch "last reminder" payment phishing _(medium confidence)_ | Suspended | 85 | Low | 2025-09-14 | – | – |
-| `defconfirmation.space` | Likely confirmation-lure phishing, offline _(low confidence)_ | Suspended | 90 | Low | 2025-12-10 | – | – |
+| `defconfirmation.space` | Likely confirmation-lure phishing, offline _(low confidence)_ | Suspended | 85 | Low | 2025-12-10 | – | – |
 | `deutchbank.co` | Deutsche Bank typosquat | Not resolving | 65 | Low | – | – | – |
 | `eventbrite.shop` | Eventbrite brand in odd TLD _(medium confidence)_ | Parked | 85 | Low | 2026-06-10 | – | – |
 | `expresscourierhub.pro` | Parcel courier phishing domain, offline _(medium confidence)_ | Gone | 60 | Low | – | – | – |

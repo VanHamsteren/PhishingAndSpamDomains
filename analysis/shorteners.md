@@ -1,6 +1,6 @@
 # URL shorteners & link-in-bio
 
-110 domains · average threat score 30/100 · generated 2026-11-21
+110 domains · average threat score 30/100 · updated 2026-12-14
 
 Status: Online 99 · Parked 2 · No website 5 · No address 2 · Gone 2
 

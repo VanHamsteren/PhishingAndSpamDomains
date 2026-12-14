@@ -1,8 +1,8 @@
 # Abused hosting, CDN & infrastructure
 
-135 domains · average threat score 15/100 · generated 2026-11-21
+137 domains · average threat score 15/100 · updated 2026-12-14
 
-Status: Online 106 · No website 5 · No address 21 · Not resolving 1 · Gone 2
+Status: Online 108 · No website 5 · No address 21 · Not resolving 1 · Gone 2
 
 [Back to overview](README.md) · columns are explained in the overview.
 
@@ -102,6 +102,7 @@ Status: Online 106 · No website 5 · No address 21 · Not resolving 1 · Gone 2
 | `postimg.cc` | Free image hosting (Postimages) used for spam images | Online | 0 | High | 2016-06-11 | – | postimages.org |
 | `privatedns.org` | Free dynamic DNS shared domain _(medium confidence)_ | Online | 30 | Medium | 2006-10-06 | 1 | – |
 | `publicnode.com` | Public blockchain RPC endpoints (Allnodes) _(medium confidence)_ | Online | 0 | High | 2016-08-16 | – | – |
+| `qip.sh` | Wildcard DNS + TLS for raw IP addresses (like nip.io), used to hide phishing servers | Online | 25 | Medium | – | – | – |
 | `qu.ax` | Anonymous file hosting | Online | 15 | Medium | – | – | – |
 | `r2.dev` | Cloudflare R2 public object storage | Online | 5 | High | 2022-08-23 | – | – |
 | `redirectme.net` | No-IP free dynamic DNS domain | Online | 20 | Medium | 2001-08-10 | 3 | freeddns.noip.com?d=redirectme.net&u=cmvkaxjly3rtzs5uzxqv |
@@ -121,6 +122,7 @@ Status: Online 106 · No website 5 · No address 21 · Not resolving 1 · Gone 2
 | `telegra.ph` | Telegraph anonymous publishing, abused for scam pages | Online | 20 | High | – | 1 | – |
 | `terabox.com` | TeraBox cloud storage, abused for file sharing _(medium confidence)_ | Online | 0 | High | 2008-07-18 | – | – |
 | `testmachine.freeddns.org` | Dynamic DNS hostname (freeddns), offline _(medium confidence)_ | Not resolving | 20 | Medium | – | – | – |
+| `thum.io` | Website screenshot API, used to show page previews in spam _(medium confidence)_ | Online | 25 | Medium | – | – | – |
 | `ub-assets.com` | Landing-page asset CDN, likely Unbounce _(low confidence)_ | No address | 10 | Medium | 2022-11-07 | – | – |
 | `ubo-cms.com` | CMS asset domain, likely landing-page infrastructure _(low confidence)_ | No address | 25 | Medium | 2023-12-15 | – | – |
 | `ubpages.com` | Unbounce free landing-page domain | Online | 30 | Medium | 2015-12-14 | 1 | – |

@@ -1,8 +1,8 @@
 # Analytics, tracking & data brokers
 
-183 domains · average threat score 9/100 · generated 2026-11-21
+185 domains · average threat score 9/100 · updated 2026-12-14
 
-Status: Online 126 · Parked 1 · No website 8 · No address 43 · DNS error 2 · Not resolving 1 · Gone 2
+Status: Online 128 · Parked 1 · No website 8 · No address 43 · DNS error 2 · Not resolving 1 · Gone 2
 
 [Back to overview](README.md) · columns are explained in the overview.
 
@@ -35,7 +35,9 @@ Status: Online 126 · Parked 1 · No website 8 · No address 43 · DNS error 2 �
 | `cedexis-test.com` | Cedexis (Citrix) real-user measurement | Online | 20 | Low | 2014-07-09 | 2 | www.cedexis.com |
 | `chartbeat.com` | Chartbeat web analytics | Online | 0 | Low | 2004-08-02 | 5 | – |
 | `chd01.com` | Tracking domain listed in EasyPrivacy _(medium confidence)_ | No address | 15 | Low | 2020-04-23 | 1 | – |
+| `clearbit.com` | B2B data enrichment / data broker (Clearbit, now HubSpot) | Online | 10 | Low | 2003-07-04 | 5 | – |
 | `clickagy.com` | Clickagy intent-data broker | Online | 10 | Low | 2012-06-30 | 5 | – |
+| `clickcease.com` | Click-fraud detection script that fingerprints visitors (ClickCease/CHEQ) | Online | 20 | Low | 2014-03-13 | 6 | – |
 | `cloudflareinsights.com` | Cloudflare Web Analytics beacon | Online | 10 | Low | 2019-08-30 | 3 | – |
 | `cmp.ad.nl` | Consent manager of Dutch news site AD.nl _(medium confidence)_ | Not resolving | 10 | Low | 1995-10-02 | – | – |
 | `company-target.com` | Demandbase B2B tracking | Online | 0 | Low | 2012-08-06 | 4 | – |
@@ -167,7 +169,7 @@ Status: Online 126 · Parked 1 · No website 8 · No address 43 · DNS error 2 �
 | `tapad.com` | Cross-device identity graph (Tapad, Experian) | Online | 0 | Low | 2002-08-15 | 5 | – |
 | `telly.com` | Telly ad-supported smart TV company (ad/data tracking) _(medium confidence)_ | Online | 5 | Low | 1996-12-13 | – | – |
 | `temptation.nu.nl` | NU.nl Temptation engagement script domain (DPG Media) _(medium confidence)_ | Online | 15 | Low | 1998-05-26 | – | – |
-| `thrtle.com` | Throtle identity resolution/tracking pixel | Online | 10 | Low | 2016-12-08 | 5 | – |
+| `thrtle.com` | Throtle identity resolution/tracking pixel | Online | 0 | Low | 2016-12-08 | 5 | – |
 | `tman.xyz` | IP/user-agent echo endpoint (IP lookup) _(medium confidence)_ | Online | 30 | Low | 2018-03-07 | – | – |
 | `top100.ru` | Rambler Top100 web analytics counter | Online | 15 | Low | – | – | – |
 | `tracify.ai` | E-commerce tracking/attribution (Tracify) | Online | 20 | Low | 2021-08-09 | 1 | – |

@@ -1,8 +1,8 @@
 # Redirects, link tracking & cloaking
 
-468 domains · average threat score 52/100 · generated 2026-11-21
+480 domains · average threat score 52/100 · updated 2026-12-14
 
-Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 17 · Not resolving 9 · Suspended 16 · Gone 101
+Status: Online 235 · Parked 23 · No website 18 · No address 61 · DNS error 17 · Not resolving 9 · Suspended 16 · Gone 101
 
 [Back to overview](README.md) · columns are explained in the overview.
 
@@ -32,7 +32,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `actrk3.com` | Numbered tracking redirector _(medium confidence)_ | No address | 50 | Low | 2025-06-04 | – | – |
 | `admitad.com` | Affiliate network tracking (Admitad) | Online | 45 | Low | 2009-09-24 | 4 | – |
 | `adofferslink.com` | Ad offer link redirector _(medium confidence)_ | No address | 45 | Low | 2020-11-24 | – | – |
-| `adpgtrack.com` | Ad tracking redirector _(medium confidence)_ | Online | 65 | Low | 2016-12-12 | 1 | – |
+| `adpgtrack.com` | Ad tracking redirector _(medium confidence)_ | Online | 55 | Low | 2016-12-12 | 1 | – |
 | `adtrk3.com` | Numbered tracking redirector _(medium confidence)_ | No address | 45 | Low | 2023-08-23 | – | – |
 | `advertracker.com` | Ad tracking redirector _(medium confidence)_ | No address | 50 | Low | 2020-01-22 | 2 | – |
 | `advertracker2.com` | Numbered ad tracking redirector _(medium confidence)_ | No address | 45 | Low | 2020-08-11 | – | – |
@@ -50,8 +50,8 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `aitrack4.com` | Numbered tracking redirector _(medium confidence)_ | No website | 50 | Low | 2024-12-06 | – | – |
 | `aitrack5.com` | Numbered tracking redirector _(medium confidence)_ | Online | 55 | Low | 2024-12-06 | – | – |
 | `aitrack9.com` | Numbered tracking redirector _(medium confidence)_ | Online | 55 | Low | 2025-01-15 | – | – |
-| `aitracker2.com` | Numbered tracking redirector _(medium confidence)_ | No address | 55 | Low | 2025-11-28 | – | – |
-| `aitracker8.com` | Numbered tracking redirector _(medium confidence)_ | No address | 55 | Low | 2025-11-28 | – | – |
+| `aitracker2.com` | Numbered tracking redirector _(medium confidence)_ | No address | 50 | Low | 2025-11-28 | – | – |
+| `aitracker8.com` | Numbered tracking redirector _(medium confidence)_ | No address | 50 | Low | 2025-11-28 | – | – |
 | `am1la8v.com` | Random-string tracker domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
 | `amaracourses.co.uk` | Cloaking domain redirecting visitors to Google _(low confidence)_ | Online | 60 | Low | 2025-07-29 | – | www.google.com |
 | `an1no1l.com` | Random-string tracker domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
@@ -97,6 +97,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `christopheantoine.click` | Personal-name throwaway .click redirector _(low confidence)_ | Gone | 40 | Low | – | – | – |
 | `cieloangular.space` | Throwaway redirect domain, offline _(low confidence)_ | Suspended | 85 | Low | 2026-09-02 | 1 | – |
 | `circusslaves.com` | Redirect domain (listed in redirect lists) _(low confidence)_ | Gone | 50 | Low | – | 1 | – |
+| `ciucate.com` | Blank page on Japanese hosting, likely redirector _(low confidence)_ | Online | 50 | Low | 2021-08-18 | – | – |
 | `cjpowercast.com` | Likely affiliate network tracking domain _(low confidence)_ | No address | 35 | Low | 2003-09-30 | – | – |
 | `clariva5.com` | Numbered redirect domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
 | `classdetectserver.com` | Affiliate performance-tracking server | Online | 55 | Low | 2025-01-22 | – | – |
@@ -126,13 +127,13 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `dealradr.com` | Affiliate performance-tracking server | Online | 60 | Low | 2026-03-16 | – | – |
 | `dealsprofessionaltrackingprice.com` | Deal-spam tracking redirect domain _(medium confidence)_ | Online | 60 | Low | 2026-07-10 | – | – |
 | `dealswinnertrackingprice.xyz` | Deal-spam tracking redirect domain _(medium confidence)_ | Online | 65 | Low | 2026-07-10 | – | – |
-| `dfhv4y.com` | Random-string redirect domain _(low confidence)_ | Online | 60 | Low | 2025-12-01 | – | – |
+| `dfhv4y.com` | Random-string redirect domain _(low confidence)_ | Online | 55 | Low | 2025-12-01 | – | – |
 | `digitalbrandtool.com` | Affiliate performance-tracking server | Online | 60 | Low | 2025-05-03 | 1 | – |
 | `directbeam.site` | Throwaway redirect domain, offline _(low confidence)_ | Suspended | 70 | Low | 2026-08-17 | – | – |
 | `directflow.online` | Throwaway redirect domain, offline _(low confidence)_ | Suspended | 70 | Low | 2026-09-22 | – | – |
 | `distantcoding.com` | Tracking domain, offline _(low confidence)_ | Suspended | 65 | Low | 2024-07-01 | 1 | – |
 | `djaneit.com` | Tracking domain, offline _(low confidence)_ | Gone | 40 | Low | – | 1 | – |
-| `domainsweethack.com` | Affiliate performance-tracking server | Online | 60 | Low | 2025-12-04 | – | – |
+| `domainsweethack.com` | Affiliate performance-tracking server | Online | 55 | Low | 2025-12-04 | – | – |
 | `donegotaway.com` | Affiliate performance-tracking server | Online | 50 | Low | 2023-08-01 | – | – |
 | `doorkillbroad52.shop` | Numbered random word-combo redirect domain _(low confidence)_ | No website | 60 | Low | 2026-07-22 | – | – |
 | `dpbolvw.net` | CJ Affiliate click redirect | No address | 30 | Low | 2004-04-06 | 4 | – |
@@ -145,6 +146,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `dwin1.com` | Awin affiliate tracking | No address | 30 | Low | 2008-06-18 | 4 | – |
 | `dynamite-traffic.com` | Affiliate traffic network _(medium confidence)_ | Online | 55 | Low | 2024-12-06 | – | – |
 | `edwardevan.com` | JS redirector on personal-name domain _(medium confidence)_ | Parked | 50 | Low | 2020-08-10 | – | – |
+| `edwardevansmyshopify.vercel.app` | Redirecting... page on Vercel used as spam redirector | Online | 50 | Low | – | – | – |
 | `efuserassets.com` | Everflow affiliate platform asset domain _(medium confidence)_ | No address | 45 | Low | 2020-03-27 | – | – |
 | `eglsundftd.com` | Affiliate performance-tracking server | Online | 55 | Low | 2022-11-01 | 1 | – |
 | `emjcd.com` | CJ Affiliate tracking | No address | 30 | Low | 2004-04-06 | 4 | – |
@@ -161,11 +163,13 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `fnnl-fwd.com` | Funnel-forward redirect domain | Gone | 35 | Low | – | – | – |
 | `fnnl-fwd.xyz` | Funnel-forward redirect domain | Suspended | 70 | Low | 2026-07-10 | – | – |
 | `fnnl-trk.com` | Funnel tracking redirect domain | Gone | 35 | Low | – | – | – |
+| `fnnl-trk.xyz` | Funnel tracking domain (sibling of fnnl-fwd.xyz) | Online | 55 | Low | – | – | – |
 | `fourteen-mediatop17.com` | Numbered media redirect domain _(medium confidence)_ | Gone | 35 | Low | – | – | – |
 | `foxxpartners.com` | Affiliate program portal (FoxxPartners) _(low confidence)_ | Online | 55 | Low | 2024-02-14 | – | – |
-| `fqu2hs2d.com` | Random-string tracker domain _(medium confidence)_ | No address | 55 | Low | 2023-11-30 | 1 | – |
+| `fqu2hs2d.com` | Random-string tracker domain _(medium confidence)_ | No address | 50 | Low | 2023-11-30 | 1 | – |
 | `fr5trk.com` | Affiliate tracking redirect (trk) | Online | 60 | Low | 2026-07-15 | – | – |
 | `fraywaysramstar.com` | Random-word redirect domain _(low confidence)_ | Online | 60 | Low | 2026-07-10 | – | – |
+| `fubendorquia.com` | Random-name domain registered 2026-12-01, likely redirector _(low confidence)_ | No address | 55 | Low | 2026-12-01 | – | – |
 | `fusionclubd.com` | Affiliate tracking domain (performance platform default page) | Online | 50 | Low | 2023-07-03 | – | – |
 | `g3jnvhtrk.com` | Random-string affiliate tracking domain | Online | 55 | Low | 2022-03-22 | 1 | – |
 | `garagebanana.com` | Random-word domain returning OK, likely tracker _(low confidence)_ | Online | 50 | Low | 2023-02-09 | – | – |
@@ -181,6 +185,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `greenfairysaffs.com` | Affiliate network (Green Fairys Affs), vertical unclear _(low confidence)_ | Online | 55 | Low | 2025-09-02 | – | – |
 | `greenhadware.info` | Redirects to securetrackingnode tracker | Online | 65 | Low | 2026-02-08 | – | xml-v4.securetrackingnode.com |
 | `growthhero.io` | Affiliate/partner tracking software (GrowthHero) _(low confidence)_ | Online | 50 | Low | – | – | – |
+| `growxwell.com` | Affiliate tracker ("Performance Marketing Platform" template) | Online | 60 | Low | 2026-09-17 | – | – |
 | `grsm.io` | PartnerStack (GrowSumo) affiliate link domain | Online | 45 | Low | – | 3 | – |
 | `h4usj4d.com` | Random-string tracker domain _(medium confidence)_ | No address | 50 | Low | 2023-03-01 | 1 | – |
 | `happyredirect.online` | Redirect domain | Gone | 40 | Low | – | – | – |
@@ -206,7 +211,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `jumplink-ai.com` | Jump-link redirect domain _(medium confidence)_ | No address | 55 | Low | 2026-07-21 | – | – |
 | `jumplink2-ai.com` | Jump-link redirect domain _(medium confidence)_ | Online | 60 | Low | 2026-10-19 | – | – |
 | `kappamkt.com` | Marketing domain with blank page, likely tracker _(low confidence)_ | Online | 50 | Low | 2021-07-29 | – | – |
-| `keyaff.com` | Affiliate network login (KeyAffiliates) _(medium confidence)_ | Online | 50 | Low | 2016-11-23 | – | – |
+| `keyaff.com` | Affiliate network login (KeyAffiliates) _(medium confidence)_ | Online | 40 | Low | 2016-11-23 | – | – |
 | `kliktra.com` | Click tracking domain _(medium confidence)_ | No website | 50 | Low | 2025-11-06 | – | – |
 | `klikvia.info` | Click redirect domain _(medium confidence)_ | Online | 60 | Low | 2025-06-19 | – | – |
 | `kqzyfj.com` | CJ Affiliate (Commission Junction) tracking | No address | 30 | Low | 2004-04-06 | 5 | – |
@@ -222,7 +227,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `linksactioning.com` | Link tracking domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
 | `lnk2trk.com` | Link tracking redirector | Online | 50 | Low | 2023-08-01 | – | – |
 | `loadingandloadingmore.com` | Redirect/loading-page domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
-| `logr-in.com` | High-traffic new domain, likely tracker/redirect _(low confidence)_ | No address | 45 | Low | 2025-12-08 | – | – |
+| `logr-in.com` | High-traffic new domain, likely tracker/redirect _(low confidence)_ | No address | 40 | Low | 2025-12-08 | – | – |
 | `lopu-redirect1.com` | Numbered redirect domain | Gone | 35 | Low | – | – | – |
 | `loranimia-fichaliun.pro` | Random-name .pro redirector, offline _(low confidence)_ | Gone | 40 | Low | – | – | – |
 | `lt45.net` | Daisycon affiliate tracking domain | Online | 45 | Low | 2008-07-04 | 1 | – |
@@ -260,6 +265,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `ni03hfph.com` | Random-string tracker domain _(low confidence)_ | No address | 70 | Low | 2026-02-24 | 1 | – |
 | `nl01trckingmic.com` | Numbered tracking domain _(medium confidence)_ | Online | 50 | Low | 2022-03-10 | – | – |
 | `nl02trckingmic.com` | Numbered tracking domain _(medium confidence)_ | Online | 50 | Low | 2022-03-10 | – | – |
+| `nopadop.com` | Random-name domain registered 2026, likely redirector _(low confidence)_ | Online | 60 | Low | 2026-07-10 | – | – |
 | `northwavepoint.com` | New high-traffic domain, likely tracker _(low confidence)_ | No address | 45 | Low | 2026-01-28 | – | – |
 | `notifcation.news` | Push-notification spam domain, offline _(medium confidence)_ | Gone | 35 | Low | – | – | – |
 | `notification-redirection-link.com` | Notification redirect link domain | Suspended | 65 | Low | 2026-07-24 | – | – |
@@ -281,6 +287,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `otokolaylik.de` | Cloaking redirector, now sends to Google _(medium confidence)_ | Online | 55 | Low | – | – | www.google.com |
 | `p8btrk.com` | Tracking redirector _(medium confidence)_ | Online | 65 | Low | 2022-09-07 | 1 | – |
 | `paginabezoeker383762.ru` | Numbered Dutch-named .ru redirector _(medium confidence)_ | Not resolving | 45 | Low | – | – | – |
+| `paltot.com` | Affiliate tracker ("Performance Marketing Platform" template) | Online | 60 | Low | 2026-01-13 | – | – |
 | `paltrck02.com` | Numbered tracking domain _(medium confidence)_ | DNS error | 50 | Low | 2022-10-31 | 1 | – |
 | `pansoraitem.click` | .click redirector, no content _(low confidence)_ | No website | 60 | Low | 2026-06-02 | – | – |
 | `paragongourmet.com` | Affiliate performance-tracking domain | Online | 65 | Low | 2023-08-18 | 2 | – |
@@ -300,6 +307,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `pouipoer.com` | Random-string domain on malware list, offline _(low confidence)_ | Gone | 50 | Low | – | 1 | – |
 | `ppltrk2.com` | Numbered affiliate tracking domain _(medium confidence)_ | Gone | 35 | Low | – | – | – |
 | `prdredir.com` | Ad/affiliate redirect domain _(medium confidence)_ | Online | 45 | Low | 2019-08-09 | 3 | – |
+| `premiumhostlogic.com` | Affiliate tracker ("Performance Marketing Platform" template) | Online | 60 | Low | 2024-10-16 | 1 | – |
 | `preyromam.com` | Random-name domain, likely redirector _(low confidence)_ | No address | 45 | Low | 2019-12-23 | – | – |
 | `prf.hn` | Partnerize affiliate tracking redirect | Online | 35 | Medium | 2010-03-29 | 4 | – |
 | `pricillagokchan.click` | Random-name .click spam redirector, offline _(low confidence)_ | Gone | 40 | Low | – | – | – |
@@ -345,8 +353,9 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `routeperch.shop` | Route redirector, offline _(low confidence)_ | Suspended | 70 | Low | 2026-09-22 | – | – |
 | `rptnw.com` | Random-string tracker domain _(low confidence)_ | Online | 50 | Low | 2023-10-17 | – | – |
 | `rro1ho5p.com` | Random-string tracker domain _(low confidence)_ | DNS error | 55 | Low | 2026-04-14 | – | – |
+| `rubiconredirect.com` | Redirect domain (not Magnite/Rubicon Project) _(medium confidence)_ | Online | 55 | Low | 2019-08-09 | 1 | – |
 | `rzu8p2ywj.com` | Random-string tracker domain _(low confidence)_ | DNS error | 45 | Low | 2023-01-27 | – | – |
-| `s1q59z44q.top` | Random-string spam domain _(low confidence)_ | No address | 60 | Low | 2025-11-24 | – | – |
+| `s1q59z44q.top` | Random-string spam domain _(low confidence)_ | No address | 55 | Low | 2025-11-24 | – | – |
 | `s74nptrk.com` | Random tracking domain _(medium confidence)_ | Gone | 50 | Low | – | 1 | – |
 | `sadkkeomek-dhdyujs.my` | Random-string spam domain, offline _(low confidence)_ | Not resolving | 50 | Low | – | – | – |
 | `safebestredirssl.com` | Redirect domain, offline _(medium confidence)_ | Gone | 35 | Low | – | – | – |
@@ -407,7 +416,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `threeneptuneboot.com` | Random-word redirector (loader page), ad/malware listed _(medium confidence)_ | Parked | 70 | Low | 2024-09-18 | 2 | – |
 | `tmhtrk.com` | Affiliate tracking/redirect domain (trk) | No address | 45 | Low | 2017-06-21 | – | – |
 | `topnewlink.com` | Link-themed redirect domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
-| `torvult.com` | Performance-marketing tracker instance | Online | 60 | Low | 2025-11-25 | – | – |
+| `torvult.com` | Performance-marketing tracker instance | Online | 55 | Low | 2025-11-25 | – | – |
 | `trackallnotifrewa.com` | Notification/reward tracking redirector _(medium confidence)_ | Online | 60 | Low | 2025-12-22 | – | – |
 | `trackerlessnow.com` | Tracking-themed redirect domain, offline _(low confidence)_ | Suspended | 65 | Low | 2026-03-09 | – | – |
 | `trackingforthebestnetwork1.com` | Numbered affiliate tracking domain, offline _(medium confidence)_ | Gone | 35 | Low | – | – | – |
@@ -430,6 +439,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `trkio.com` | Tracking redirect domain (trk) _(medium confidence)_ | No address | 65 | Low | 2024-02-01 | 1 | – |
 | `trkng.nl` | Tracking redirect domain (trkng) _(medium confidence)_ | Online | 50 | Low | 2021-02-02 | – | – |
 | `trlxcf02.com` | Random-string tracker domain _(medium confidence)_ | Parked | 50 | Low | 2019-12-02 | – | – |
+| `troubleshoottechissue.com` | Affiliate tracker ("Performance Marketing Platform" template), tech-support name _(medium confidence)_ | Online | 55 | Low | 2025-01-20 | – | – |
 | `trygver.com` | Performance-marketing tracker instance | Online | 55 | Low | 2021-07-16 | 1 | – |
 | `univtrck.com` | Tracking redirect domain (trck) | Online | 55 | Low | 2025-03-21 | – | – |
 | `untrackerless.com` | Tracking-themed domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
@@ -441,6 +451,7 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `velqunora.com` | Performance-marketing tracker instance | Online | 60 | Low | 2026-03-04 | – | – |
 | `verified-redirect.com` | Redirect domain by name | Online | 60 | Low | 2026-07-20 | – | – |
 | `vigit33.com` | Numbered domain with coming-soon cover _(low confidence)_ | Online | 60 | Low | 2026-08-19 | – | – |
+| `vigit99.com` | Numbered domain with coming-soon cover (vigit33 series) | Online | 60 | Low | 2026-07-22 | – | – |
 | `virtualpushplatform.com` | PushPlus web-push notification platform | Online | 55 | Low | 2021-02-11 | 1 | – |
 | `visitygo.io` | Visit-tracking-style domain behind Cloudflare _(low confidence)_ | Online | 50 | Low | – | – | – |
 | `waitforserver.com` | Performance-marketing tracker instance | Online | 70 | Low | 2025-07-04 | 1 | – |
@@ -467,12 +478,13 @@ Status: Online 225 · Parked 23 · No website 17 · No address 60 · DNS error 1
 | `yfdpco7.com` | Numbered random tracker domain with traffic _(medium confidence)_ | Online | 55 | Low | 2025-03-20 | – | – |
 | `yoylink.com` | Tracker-listed link domain, offline _(low confidence)_ | Gone | 40 | Low | – | 1 | – |
 | `yrxtrk.com` | Affiliate tracking domain (trk) | No address | 30 | Low | 2015-09-16 | 1 | – |
+| `ytrack11.com` | Numbered tracking domain (ytrack series) | No website | 50 | Low | 2025-11-20 | – | – |
 | `ytrack14.com` | Numbered tracking domain | Online | 55 | Low | 2025-11-20 | – | – |
 | `ytrack3.com` | Numbered tracking domain | Online | 55 | Low | 2025-11-20 | – | – |
 | `ytrack4.com` | Numbered tracking domain | Online | 55 | Low | 2025-11-20 | – | – |
 | `ytrack5.com` | Numbered tracking domain | Online | 55 | Low | 2025-11-20 | – | – |
 | `zc37kdkl.com` | Random-string domain, malware-listed _(low confidence)_ | No address | 65 | Low | 2024-05-23 | 1 | – |
-| `zelvios.com` | Performance-marketing tracker instance | Parked | 60 | Low | 2025-11-25 | – | – |
+| `zelvios.com` | Performance-marketing tracker instance | Parked | 55 | Low | 2025-11-25 | – | – |
 | `zentigo3.com` | Numbered clone domain behind Cloudflare _(low confidence)_ | Online | 55 | Low | 2025-06-26 | – | – |
 | `zephelia.com` | Performance-marketing tracker instance | Online | 60 | Low | 2026-06-08 | – | – |
 | `zephyrwave.com` | Performance-marketing tracker instance | Online | 50 | Low | 2023-04-13 | – | – |

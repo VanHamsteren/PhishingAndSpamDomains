@@ -1,8 +1,8 @@
 # Spam, lead-gen & prize scams
 
-434 domains · average threat score 49/100 · generated 2026-11-21
+441 domains · average threat score 49/100 · updated 2026-12-14
 
-Status: Online 193 · Parked 15 · No website 13 · No address 14 · DNS error 14 · Not resolving 19 · Suspended 20 · Gone 146
+Status: Online 199 · Parked 16 · No website 13 · No address 14 · DNS error 14 · Not resolving 19 · Suspended 20 · Gone 146
 
 [Back to overview](README.md) · columns are explained in the overview.
 
@@ -11,7 +11,7 @@ Status: Online 193 · Parked 15 · No website 13 · No address 14 · DNS error 1
 | `0870hotjobs.com` | UK job-ad spam domain (0870 premium-rate style), offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
 | `1002-onlinewinacties.com` | Dutch prize/winactie spam site | Online | 50 | Low | 2020-06-05 | – | – |
 | `100promovip.com` | Likely promo/prize spam redirector _(low confidence)_ | Online | 50 | Low | 2020-03-11 | – | – |
-| `4kmedia-market.com` | Likely IPTV/4K media subscription spam _(low confidence)_ | Suspended | 60 | Low | 2023-12-14 | – | – |
+| `4kmedia-market.com` | Likely IPTV/4K media subscription spam _(low confidence)_ | Suspended | 55 | Low | 2023-12-14 | – | – |
 | `7star-hd.com` | Likely IPTV subscription spam _(medium confidence)_ | No website | 55 | Low | 2026-10-10 | – | – |
 | `909play.com` | Dutch prize-game/winactie site _(medium confidence)_ | Online | 50 | Low | 2019-07-09 | – | – |
 | `909support.com` | Likely support domain of 909play prize-game operator _(low confidence)_ | No website | 45 | Low | 2021-03-08 | – | – |
@@ -162,7 +162,7 @@ Status: Online 193 · Parked 15 · No website 13 · No address 14 · DNS error 1
 | `drquizo.com` | Likely quiz-funnel spam domain _(low confidence)_ | No address | 55 | Low | 2026-06-25 | – | – |
 | `dwaynetmartin.com` | Spam sender domain with unsubscribe page _(medium confidence)_ | Online | 50 | Low | 2019-03-06 | – | – |
 | `e-mailadressen.com` | Email-address list domain _(low confidence)_ | Parked | 60 | Low | 2026-04-01 | – | – |
-| `ecomcollaborate.com` | E-commerce "money-making" membership site _(low confidence)_ | Online | 55 | Low | 2023-12-03 | – | – |
+| `ecomcollaborate.com` | E-commerce "money-making" membership site _(low confidence)_ | Online | 50 | Low | 2023-12-03 | – | – |
 | `ecomoffertheir.com` | Offer spam domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
 | `ecopulseplanet.live` | Throwaway spam domain, offline _(low confidence)_ | Gone | 40 | Low | – | – | – |
 | `ediresendmail.com` | Spammer mail-sending domain _(medium confidence)_ | Online | 55 | Low | 2024-09-23 | – | – |
@@ -233,7 +233,7 @@ Status: Online 193 · Parked 15 · No website 13 · No address 14 · DNS error 1
 | `iptvprime.us` | IPTV subscription spam | Not resolving | 45 | Low | – | – | – |
 | `iptvunlimited.net` | IPTV subscription spam | Gone | 35 | Low | – | – | – |
 | `kingiptv.nl` | Dutch IPTV subscription spam | Not resolving | 50 | Low | 2025-05-16 | – | – |
-| `koraiq7.com` | Likely Arabic football (kora) streaming piracy _(low confidence)_ | Online | 60 | Low | 2025-12-12 | – | – |
+| `koraiq7.com` | Likely Arabic football (kora) streaming piracy _(low confidence)_ | Online | 55 | Low | 2025-12-12 | – | – |
 | `lanterngru.com` | Spam sender domain with unsubscribe app _(medium confidence)_ | Online | 50 | Low | 2022-06-09 | – | – |
 | `laterhornpike.com` | Random-word domain, likely spam sender _(low confidence)_ | Gone | 35 | Low | – | – | – |
 | `latestnews-store.site` | Likely fake-news landing domain _(low confidence)_ | DNS error | 55 | Low | 2025-10-14 | – | – |
@@ -274,6 +274,7 @@ Status: Online 193 · Parked 15 · No website 13 · No address 14 · DNS error 1
 | `marketingpro.market` | Marketing spam domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
 | `marketingsmartmind.com` | Marketing spam domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
 | `marketpromos.online` | Promo spam domain, now for sale _(low confidence)_ | Parked | 65 | Low | 2026-09-21 | – | expireddomains.com |
+| `marvislab.com` | Generic agency site registered 2026, likely spam sender front _(low confidence)_ | Online | 60 | Low | 2026-02-27 | – | – |
 | `mastersinleads.com` | Lead-generation domain _(medium confidence)_ | Online | 55 | Low | 2024-04-09 | – | – |
 | `matchflooracorncone.com` | Random-word spam unsubscribe page domain _(medium confidence)_ | Online | 60 | Low | 2026-08-15 | – | – |
 | `maxwebleads.com` | Lead-generation domain _(medium confidence)_ | Online | 60 | Low | 2026-04-20 | – | – |
@@ -319,10 +320,11 @@ Status: Online 193 · Parked 15 · No website 13 · No address 14 · DNS error 1
 | `panelwise.nl` | Dutch paid-survey panel _(medium confidence)_ | Online | 50 | Low | 2022-05-20 | – | – |
 | `paperchairone.com` | Random-word spam unsubscribe page domain _(medium confidence)_ | Online | 75 | Low | 2025-12-31 | 1 | – |
 | `pastnewsnow.com` | Likely fake news spam domain, offline _(low confidence)_ | Not resolving | 50 | Low | 2025-09-10 | – | – |
-| `pencilvesselspace.com` | Random-word spam unsubscribe page domain _(medium confidence)_ | Online | 60 | Low | 2025-12-06 | – | – |
+| `pencilvesselspace.com` | Random-word spam unsubscribe page domain _(medium confidence)_ | Online | 55 | Low | 2025-12-06 | – | – |
 | `people-search.info` | People-search spam domain (placeholder) _(low confidence)_ | Online | 65 | Low | 2026-05-12 | – | – |
 | `peppermaildirect.com` | Spam mailer domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
 | `perfdevhostfenc.com` | Random-word spam unsubscribe page domain _(medium confidence)_ | Online | 60 | Low | 2026-06-25 | – | – |
+| `pervasivemarketing.com` | Marketing domain, now a hosting placeholder _(low confidence)_ | Online | 40 | Low | 2015-03-07 | – | – |
 | `picturefloorroof.com` | Random-word spam domain _(low confidence)_ | Online | 55 | Low | 2025-07-08 | – | – |
 | `polmarketer.com` | Likely spam marketing sender domain, offline _(low confidence)_ | Gone | 35 | Low | – | – | – |
 | `popatv.pro` | Likely IPTV subscription spam, offline _(low confidence)_ | Gone | 40 | Low | – | – | – |
@@ -339,6 +341,7 @@ Status: Online 193 · Parked 15 · No website 13 · No address 14 · DNS error 1
 | `promoxtra.space` | Promo spam domain, SERVFAIL _(low confidence)_ | DNS error | 55 | Low | 2025-10-15 | – | – |
 | `propertyoffers.online` | Property offers lead-gen spam _(low confidence)_ | Online | 55 | Low | 2019-05-27 | – | – |
 | `pujcka.cz` | Czech loan comparison lead-gen site _(low confidence)_ | Online | 40 | Low | 1998-08-03 | – | – |
+| `pumasola.com` | Cloned Arabic marketing-agency template (Space Dynamic), spam sender front _(medium confidence)_ | Online | 60 | Low | 2026-09-15 | – | – |
 | `qovani.com` | Made-for-advertising guides site _(medium confidence)_ | Online | 50 | Low | 2026-05-04 | 2 | – |
 | `quiztionnaire.uk` | Quiz/survey scam domain _(medium confidence)_ | Online | 65 | Low | 2022-09-08 | 1 | – |
 | `raffletrack.com` | Raffle/prize tracking domain _(low confidence)_ | Online | 50 | Low | 2020-09-29 | – | – |
@@ -378,6 +381,7 @@ Status: Online 193 · Parked 15 · No website 13 · No address 14 · DNS error 1
 | `stancelong.com` | Thin made-for-advertising site _(low confidence)_ | Online | 50 | Low | 2023-08-05 | – | – |
 | `startup.info` | Startup directory/guest-post content site _(low confidence)_ | Online | 45 | Low | 2002-07-13 | – | – |
 | `streamingflo.online` | Likely IPTV/streaming subscription spam _(low confidence)_ | No address | 60 | Low | 2026-01-05 | – | – |
+| `superoffergroup.com` | Super offer spam domain _(medium confidence)_ | Online | 50 | Low | 2020-12-18 | – | – |
 | `surveycarrot.com` | Survey reward lead-gen _(medium confidence)_ | Online | 50 | Low | 2017-10-09 | – | – |
 | `surveysage.net` | Survey reward lead-gen, offline _(medium confidence)_ | Gone | 35 | Low | – | – | – |
 | `sweeping.info` | Sweepstakes-themed name, offline _(low confidence)_ | Gone | 40 | Low | – | – | – |
@@ -389,12 +393,14 @@ Status: Online 193 · Parked 15 · No website 13 · No address 14 · DNS error 1
 | `tarot-rosana.fr` | Psychic/tarot reading lead-gen site _(medium confidence)_ | Online | 50 | Low | 2017-03-02 | – | – |
 | `taskvoma.com` | Generic 'e-commerce marketing' front with unsubscribe page; spam sender _(medium confidence)_ | Online | 60 | Low | 2026-11-13 | – | – |
 | `technewsonline.top` | Fake tech news .top, malware-listed _(low confidence)_ | DNS error | 70 | Low | 2025-11-11 | 1 | – |
+| `techsenders.com` | Cloned Arabic marketing-agency template (Space Dynamic), spam sender front _(medium confidence)_ | Online | 55 | Low | 2024-09-19 | – | – |
 | `telutopiez.club` | Throwaway .club spam domain with provider error page, malware-listed _(low confidence)_ | Parked | 75 | Low | 2025-01-21 | 1 | – |
 | `thedeal.info` | Deal-themed spam domain, no content _(low confidence)_ | No website | 60 | Low | 2026-01-12 | – | – |
 | `theofferwinner.com` | Prize/offer-winner spam domain | Gone | 35 | Low | – | – | – |
 | `thetravelsearch.com` | Made-for-ads search arbitrage site _(medium confidence)_ | Online | 50 | Low | 2023-06-06 | – | – |
 | `theworldpurchasemarketingonline.de` | Long marketing-spam name, offline _(low confidence)_ | Not resolving | 45 | Low | – | – | – |
 | `tingermail.be` | Mail-named Belgian domain, offline; likely spam sender _(low confidence)_ | Not resolving | 45 | Low | – | – | – |
+| `top-chancen247.de` | German "Chancen 24/7" prize/lottery lure _(low confidence)_ | Online | 50 | Low | – | – | – |
 | `topofferus.info` | Offer spam domain, offline _(medium confidence)_ | Gone | 40 | Low | – | – | – |
 | `topofferweb.com` | Offer spam domain _(medium confidence)_ | No website | 45 | Low | 2022-01-15 | – | – |
 | `trafficonlineleads.com` | Lead-gen traffic domain _(medium confidence)_ | Online | 50 | Low | 2021-12-22 | – | – |
@@ -415,6 +421,7 @@ Status: Online 193 · Parked 15 · No website 13 · No address 14 · DNS error 1
 | `vastelastenwijzer.com` | Dutch fixed-costs comparison lead-gen site _(medium confidence)_ | Online | 55 | Low | 2025-10-23 | – | – |
 | `veezora.com` | IPTV subscription spam | Online | 55 | Low | 2025-07-11 | – | – |
 | `veryfastmovie.com` | Movie streaming spam domain _(low confidence)_ | No website | 55 | Low | 2026-04-23 | – | – |
+| `vexostream.com` | IPTV subscription spam (UK) | Parked | 60 | Low | 2026-11-12 | – | – |
 | `volgersverkopen.nl` | Dutch 'sell followers' spam content site _(medium confidence)_ | Online | 60 | Low | 2025-12-25 | – | – |
 | `voordeelkrantjes.nl` | Dutch 'deal flyers' spam domain _(medium confidence)_ | No address | 55 | Low | 2026-05-14 | – | – |
 | `voordeelplekjes.nl` | Dutch deals spam domain _(medium confidence)_ | Online | 60 | Low | 2026-05-14 | – | – |

@@ -1,8 +1,8 @@
 # Unknown purpose
 
-1172 domains · average threat score 34/100 · generated 2026-11-21
+1179 domains · average threat score 34/100 · updated 2026-12-14
 
-Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 48 · Not resolving 66 · Suspended 60 · Gone 629
+Status: Online 187 · Parked 22 · No website 81 · No address 85 · DNS error 49 · Not resolving 66 · Suspended 60 · Gone 629
 
 [Back to overview](README.md) · columns are explained in the overview.
 
@@ -28,6 +28,8 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `abouttpl.com` | Generic domain, no content _(low confidence)_ | No website | 40 | Low | 2024-12-06 | – | – |
 | `abseno.com` | Generic domain, no content _(low confidence)_ | No address | 35 | Low | 2022-11-05 | – | – |
 | `acceldatareconciliation.com` | Generic corporate-sounding domain, no content _(low confidence)_ | No address | 35 | Low | 2023-04-01 | – | – |
+| `acceldatauser.com` | No content; same Acceldata* series as acceldatareconciliation.com (registered same day) _(medium confidence)_ | No address | 35 | Low | 2023-04-01 | – | – |
+| `acceldatavalue.com` | No content; same Acceldata* series as acceldatareconciliation.com (registered same day) _(medium confidence)_ | No address | 35 | Low | 2023-04-01 | – | – |
 | `accounard.com` | Made-up-word domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `acesse.dev` | Portuguese 'acesse' .dev domain, unresolvable _(low confidence)_ | DNS error | 45 | Low | 2026-10-03 | – | – |
 | `acs-domains.net` | Infrastructure-style domain, no content _(low confidence)_ | No address | 40 | Low | 2024-04-15 | – | – |
@@ -35,7 +37,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `adhocbare.store` | Template creative-studio site on .store, unclear role _(low confidence)_ | Online | 50 | Low | 2024-07-12 | – | – |
 | `adolphoss.info` | Name-like .info domain, offline _(low confidence)_ | Gone | 30 | Low | – | – | – |
 | `advancerapideing.com` | Made-up-word domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
-| `advertiserpages.com` | Coming-soon page, unclear role _(low confidence)_ | Online | 50 | Low | 2025-11-24 | – | – |
+| `advertiserpages.com` | Coming-soon page, unclear role _(low confidence)_ | Online | 45 | Low | 2025-11-24 | – | – |
 | `adviserword.com` | Made-up domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `aeroproth.com` | Generic domain, no content _(low confidence)_ | No website | 35 | Low | 2021-11-16 | – | – |
 | `aesthicc.info` | Generic .info domain, offline _(low confidence)_ | Gone | 30 | Low | – | – | – |
@@ -80,7 +82,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `asurespace.com` | Generic domain, unresolvable _(low confidence)_ | DNS error | 25 | Low | 2012-01-23 | – | – |
 | `atlasinfolight.com` | Generic domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `attika24.de` | German domain, no content _(low confidence)_ | No address | 35 | Low | – | – | – |
-| `augenticdsz.com` | Gibberish domain, offline _(low confidence)_ | Suspended | 55 | Low | 2025-11-26 | – | – |
+| `augenticdsz.com` | Gibberish domain, offline _(low confidence)_ | Suspended | 50 | Low | 2025-11-26 | – | – |
 | `augustatmark.com` | Generic domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `aurumcharity.site` | Generic .site domain, offline _(low confidence)_ | Gone | 30 | Low | – | – | – |
 | `austracterian.com` | Made-up-word domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
@@ -92,6 +94,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `babykimbo.com` | Generic domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `bacilla.ru` | Russian domain, virtual server missing _(low confidence)_ | Online | 40 | Low | – | – | – |
 | `badadi.work` | Generic .work domain, offline _(low confidence)_ | Gone | 30 | Low | – | – | – |
+| `bailianhc.com` | Old Chinese domain without website, likely expired and reused _(low confidence)_ | No address | 25 | Low | 2005-08-18 | – | – |
 | `baiyizd.top` | Chinese-style .top domain, offline _(low confidence)_ | Gone | 30 | Low | – | – | – |
 | `balssew.com` | Generic domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `bamtoflis.com` | Made-up domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
@@ -116,7 +119,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `black01.click` | Numbered .click domain, offline _(low confidence)_ | Suspended | 70 | Low | 2025-10-21 | 1 | – |
 | `blackbot.tech` | Generic .tech domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `blap.net` | Old short domain, no backend _(low confidence)_ | Online | 30 | Low | 2003-02-10 | – | – |
-| `bluecoll.com` | Generic domain, flagged malware _(low confidence)_ | No address | 60 | Low | 2025-12-06 | 1 | – |
+| `bluecoll.com` | Generic domain, flagged malware _(low confidence)_ | No address | 55 | Low | 2025-12-06 | 1 | – |
 | `bluescoat.com` | Blue Coat-like name, no content _(low confidence)_ | No website | 35 | Low | 2020-11-22 | – | – |
 | `blxrbdn.com` | Popular infrastructure-style domain, purpose unclear _(low confidence)_ | No address | 15 | Medium | 2018-10-16 | – | – |
 | `boapoar.com` | Gibberish domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
@@ -135,6 +138,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `buonlavorod.org` | Italian-style domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `bwdb.xyz` | Generic .xyz domain, no content _(low confidence)_ | No address | 45 | Low | 2025-02-10 | – | – |
 | `by-rj.com` | Generic domain, no content _(low confidence)_ | No address | 45 | Low | 2026-04-06 | – | – |
+| `ca-owl.com` | Blank page, purpose unclear _(low confidence)_ | Online | 40 | Low | 2021-08-26 | – | – |
 | `cablecorporation.net` | Generic domain, no content _(low confidence)_ | No website | 40 | Low | 2025-03-11 | – | – |
 | `cafode.org` | CAFOD-like charity name, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `caitlinthedragon.com` | Personal-style domain, no content _(low confidence)_ | No address | 45 | Low | 2026-01-27 | – | – |
@@ -208,7 +212,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `cp20.us` | Offline, no clue _(low confidence)_ | Not resolving | 35 | Low | – | – | – |
 | `crinr.com` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `cristalmc.com` | Empty page _(low confidence)_ | Parked | 50 | Low | 2026-03-10 | – | – |
-| `crossvalleyproject.com` | Generic domain behind Cloudflare _(low confidence)_ | Online | 50 | Low | 2025-11-22 | – | – |
+| `crossvalleyproject.com` | Generic domain behind Cloudflare _(low confidence)_ | Online | 45 | Low | 2025-11-22 | – | – |
 | `crusheddraw.com` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `ctcom.site` | Offline, no clue _(low confidence)_ | Gone | 30 | Low | – | – | – |
 | `curiousventurer.com` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
@@ -260,7 +264,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `driveslow.info` | Offline, no clue _(low confidence)_ | Gone | 30 | Low | – | – | – |
 | `drozilo.co.uk` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `drtymth.com` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
-| `drwcha.com` | Server error, in malware list _(low confidence)_ | Online | 65 | Low | 2025-11-24 | 1 | – |
+| `drwcha.com` | Server error, in malware list _(low confidence)_ | Online | 60 | Low | 2025-11-24 | 1 | – |
 | `dtlsy.com` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `dtmf2day.com` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `duanromanplaza.de` | Offline, no clue _(low confidence)_ | Not resolving | 35 | Low | – | – | – |
@@ -311,6 +315,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `facefotbol.com` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `fahdone.digital` | No web content _(low confidence)_ | No website | 45 | Low | 2026-01-27 | – | – |
 | `fallpersona.com` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
+| `famalibeen.com` | Random-name domain, broken DNS _(low confidence)_ | DNS error | 40 | Low | 2025-01-09 | – | – |
 | `farfourlive.com` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `farmindas.com` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `fastestopt.com` | Offline, no clue _(low confidence)_ | Gone | 25 | Low | – | – | – |
@@ -343,6 +348,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `forlimaton.co.uk` | Placeholder coming-soon page, likely spam sender _(low confidence)_ | Online | 45 | Low | 2024-08-18 | – | – |
 | `fortdays.com` | No usable content _(low confidence)_ | Online | 45 | Low | 2024-11-26 | – | – |
 | `fortup.vip` | Throwaway .vip domain, offline _(low confidence)_ | Suspended | 75 | Low | 2026-04-09 | 2 | – |
+| `fpdata.co` | Blank page, purpose unclear _(low confidence)_ | Online | 40 | Low | – | – | – |
 | `freedcode.shop` | Throwaway .shop domain, offline _(low confidence)_ | Gone | 30 | Low | – | – | – |
 | `freetohappiness.com` | Offline, purpose unclear _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `freshsen11.site` | Numbered throwaway .site domain, offline _(low confidence)_ | Gone | 30 | Low | – | – | – |
@@ -369,7 +375,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `getdatafromapi.com` | Generic API-named domain, likely tracker _(low confidence)_ | Online | 50 | Low | 2026-09-08 | – | – |
 | `getin.sbs` | Throwaway .sbs domain, offline _(low confidence)_ | Gone | 30 | Low | – | – | – |
 | `getk100.cc` | Throwaway .cc domain, offline _(low confidence)_ | Gone | 40 | Low | – | 1 | – |
-| `getoce.xyz` | Throwaway .xyz domain, no content _(low confidence)_ | Parked | 55 | Low | 2025-12-11 | – | – |
+| `getoce.xyz` | Throwaway .xyz domain, no content _(low confidence)_ | Parked | 50 | Low | 2025-12-11 | – | – |
 | `getprivatelyonline.net` | Unresolvable, purpose unclear _(low confidence)_ | DNS error | 35 | Low | 2019-02-11 | – | – |
 | `getsmashwork.com` | No content, purpose unclear _(low confidence)_ | No address | 45 | Low | 2026-11-02 | – | – |
 | `getyest.com` | Random brandable domain, offline _(low confidence)_ | Not resolving | 40 | Low | 2024-10-07 | – | – |
@@ -969,7 +975,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `suvcloud.us` | Offline, no data; possibly cloud-themed scam domain _(low confidence)_ | Not resolving | 35 | Low | – | – | – |
 | `sveltee.com` | Recently registered, empty page; likely throwaway spam/redirect domain _(low confidence)_ | Online | 50 | Low | 2026-03-18 | – | – |
 | `swiftbridge.website` | Recent generic domain, no content _(low confidence)_ | No website | 50 | Low | 2026-09-22 | – | – |
-| `swiftservedirect.xyz` | Recent .xyz, empty page; likely throwaway spam domain _(low confidence)_ | Parked | 55 | Low | 2025-12-09 | – | – |
+| `swiftservedirect.xyz` | Recent .xyz, empty page; likely throwaway spam domain _(low confidence)_ | Parked | 50 | Low | 2025-12-09 | – | – |
 | `swplo.info` | Random short name, offline _(low confidence)_ | Gone | 30 | Low | – | – | – |
 | `sytek.info` | Offline, no data _(low confidence)_ | Gone | 30 | Low | – | – | – |
 | `tahnosvibes.fit` | Random .fit domain, unresolvable _(low confidence)_ | DNS error | 40 | Low | 2025-10-26 | – | – |
@@ -1013,6 +1019,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `tigeraircompressor.com` | Product-named domain, no content _(low confidence)_ | No website | 35 | Low | 2021-11-11 | – | – |
 | `tigergeneratorth.com` | Product-named domain, no content _(low confidence)_ | No website | 35 | Low | 2021-11-12 | – | – |
 | `tighteen.com` | Random name, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
+| `tinyweb4u.com` | Thai web-design landing page registered 2026-10 _(low confidence)_ | Online | 50 | Low | 2026-10-01 | – | – |
 | `tions.biz` | Random fragment name, offline _(low confidence)_ | Gone | 30 | Low | – | – | – |
 | `titanomon.com` | Redirects to Spanish brand-activation agency _(low confidence)_ | Online | 40 | Low | 2023-06-23 | – | www.hyperionow.com |
 | `tn-cloud.net` | Popular cloud/API domain, purpose unclear _(low confidence)_ | No website | 15 | Low | 2014-01-09 | – | – |
@@ -1079,12 +1086,12 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `verlastonkura.ink` | Random-word .ink, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `veronicwest.beauty` | Throwaway .beauty, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `versfleur.com` | Offline, no data _(low confidence)_ | Not resolving | 40 | Low | 2025-09-12 | – | – |
-| `verthat.com` | No content _(low confidence)_ | No address | 45 | Low | 2025-11-27 | – | – |
+| `verthat.com` | No content _(low confidence)_ | No address | 40 | Low | 2025-11-27 | – | – |
 | `vescala.biz` | Offline, no data _(low confidence)_ | Gone | 30 | Low | – | – | – |
 | `vibeasrise.com` | Offline, no data _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `videotubeai.com` | No content _(low confidence)_ | No website | 40 | Low | 2025-10-24 | – | – |
 | `viduateddianilide.org` | Random-word domain, offline _(low confidence)_ | Gone | 25 | Low | – | – | – |
-| `vinselo.com` | No content _(low confidence)_ | No website | 35 | Low | 2016-12-04 | – | – |
+| `vinselo.com` | No content _(low confidence)_ | No website | 25 | Low | 2016-12-04 | – | – |
 | `vipleyo.com` | Unresolvable _(low confidence)_ | DNS error | 25 | Low | 2015-04-03 | – | – |
 | `viprsp.nl` | Dutch domain, no content, fraud-listed subdomain _(low confidence)_ | No website | 25 | Low | 2015-09-03 | – | – |
 | `vipvp3.com` | Empty page _(low confidence)_ | Online | 45 | Low | 2024-11-21 | – | – |
@@ -1143,7 +1150,7 @@ Status: Online 184 · Parked 22 · No website 81 · No address 82 · DNS error 4
 | `wpdconsultants.lat` | Offline, no data _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `xixiangcha.net` | Chinese domain behind WAF _(low confidence)_ | Online | 45 | Low | 2024-11-29 | – | – |
 | `xizeec.com` | Offline, no data _(low confidence)_ | Gone | 25 | Low | – | – | – |
-| `xj4.pw` | Short .pw with coming-soon page _(low confidence)_ | Online | 55 | Low | 2025-11-24 | – | – |
+| `xj4.pw` | Short .pw with coming-soon page _(low confidence)_ | Online | 50 | Low | 2025-11-24 | – | – |
 | `xln-t.com` | Offline, no data _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `xuahongbi.shop` | Random .shop with placeholder page _(low confidence)_ | Online | 55 | Low | 2026-08-03 | – | – |
 | `xvservice.net` | Popular service domain, purpose unclear _(low confidence)_ | No address | 25 | Low | 2019-08-02 | – | – |

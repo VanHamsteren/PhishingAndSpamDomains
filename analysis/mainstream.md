@@ -1,8 +1,8 @@
 # Mainstream services (likely legitimate)
 
-199 domains · average threat score 1/100 · generated 2026-11-21
+202 domains · average threat score 1/100 · updated 2026-12-14
 
-Status: Online 177 · Parked 1 · No website 3 · No address 18
+Status: Online 179 · Parked 1 · No website 3 · No address 19
 
 [Back to overview](README.md) · columns are explained in the overview.
 
@@ -44,6 +44,8 @@ Status: Online 177 · Parked 1 · No website 3 · No address 18
 | `coindesk.com` | CoinDesk crypto news | Online | 0 | High | 2008-05-04 | – | – |
 | `coingecko.com` | CoinGecko crypto price tracker | Online | 0 | High | 2014-03-26 | – | – |
 | `coinlib.io` | Coinlib crypto price site _(medium confidence)_ | Online | 5 | High | – | – | – |
+| `comm100.com` | Live-chat / customer-service SaaS (Comm100); same kind as crisp.chat and tawk.to | Online | 0 | High | 2009-05-07 | 1 | – |
+| `comm100.io` | Comm100 live-chat infrastructure domain | No address | 0 | High | – | – | – |
 | `confirmit.com` | Forsta/Confirmit survey research platform _(medium confidence)_ | Online | 0 | High | 1998-12-23 | 1 | www.forsta.com |
 | `cookiepedia.co.uk` | OneTrust cookie information site _(medium confidence)_ | Online | 0 | High | 2011-11-01 | – | – |
 | `corp.google.com` | Google internal corporate domain | Online | 0 | High | 1997-09-15 | – | – |
@@ -75,6 +77,7 @@ Status: Online 177 · Parked 1 · No website 3 · No address 18
 | `geekai.co` | Chinese AI chatbot aggregator (GeekAI) _(low confidence)_ | Online | 5 | High | – | – | – |
 | `getjobber.com` | Field-service business software (Jobber) | Online | 0 | High | 2011-06-06 | – | – |
 | `getpocket.com` | Mozilla Pocket read-later service (discontinued) | Online | 0 | High | 2011-02-03 | 1 | – |
+| `google.com.sg` | Google Singapore, abused as open redirect (like google.vu) | Online | 0 | High | 2002-07-05 | 1 | www.google.com |
 | `google.vu` | Google Vanuatu search (abused as open redirect) | Online | 0 | High | – | – | www.google.com |
 | `gyazo.com` | Screenshot sharing service (Gyazo) | Online | 0 | High | 2007-08-31 | – | – |
 | `helloextend.com` | Product warranty platform (Extend) _(medium confidence)_ | Online | 0 | High | 2018-09-27 | 1 | www.extend.com |

@@ -1,6 +1,7 @@
 # Blocklist analysis
 
-Snapshot of all **4,292** domains in [`Blocklist.txt`](../Blocklist.txt), generated on 2026-11-21.
+All **4,344** domains in [`Blocklist.txt`](../Blocklist.txt), last updated on 2026-12-14.
+Status was checked on 2026-11-21 for the original list and on the day a domain was added for later additions.
 Every domain is grouped by type, checked to see if it still exists, cross-checked against other public
 blocklists and given a threat score. The full data set is in [`domains.csv`](domains.csv).
 
@@ -14,35 +15,35 @@ blocklists and given a threat score. The full data set is in [`domains.csv`](dom
 |---|---:|---:|---:|---:|
 | [Phishing & brand impersonation](phishing.md) | 125 | 70 | 21 | 73 |
 | [Fake shops & product scams](fake-shops.md) | 203 | 102 | 72 | 58 |
-| [Investment, crypto & money scams](investment-scams.md) | 61 | 26 | 13 | 64 |
+| [Investment, crypto & money scams](investment-scams.md) | 62 | 27 | 14 | 65 |
 | [Malware, PUPs & tech-support scams](malware.md) | 32 | 19 | 11 | 68 |
-| [Gambling & casino](casino.md) | 442 | 410 | 304 | 54 |
-| [Dating & adult](dating-adult.md) | 73 | 57 | 44 | 42 |
-| [Spam, lead-gen & prize scams](spam-leadgen.md) | 434 | 280 | 208 | 49 |
-| [Redirects, link tracking & cloaking](redirects-tracking.md) | 468 | 361 | 248 | 52 |
-| [Compromised legitimate sites](compromised.md) | 230 | 204 | 172 | 36 |
+| [Gambling & casino](casino.md) | 455 | 423 | 316 | 54 |
+| [Dating & adult](dating-adult.md) | 74 | 58 | 44 | 42 |
+| [Spam, lead-gen & prize scams](spam-leadgen.md) | 441 | 287 | 215 | 49 |
+| [Redirects, link tracking & cloaking](redirects-tracking.md) | 480 | 373 | 258 | 52 |
+| [Compromised legitimate sites](compromised.md) | 233 | 207 | 175 | 36 |
 | [URL shorteners & link-in-bio](shorteners.md) | 110 | 108 | 101 | 30 |
-| [Abused hosting, CDN & infrastructure](hosting.md) | 135 | 132 | 106 | 15 |
-| [Email marketing & mass-mail infrastructure](email-marketing.md) | 53 | 51 | 44 | 18 |
+| [Abused hosting, CDN & infrastructure](hosting.md) | 137 | 134 | 108 | 15 |
+| [Email marketing & mass-mail infrastructure](email-marketing.md) | 54 | 52 | 44 | 18 |
 | [Advertising networks & ad tech](adtech.md) | 320 | 313 | 233 | 14 |
-| [Analytics, tracking & data brokers](tracking.md) | 183 | 181 | 127 | 9 |
-| [Parked / for-sale domains & parking services](parked.md) | 52 | 51 | 50 | 35 |
-| [Mainstream services (likely legitimate)](mainstream.md) | 199 | 199 | 178 | 1 |
-| [Unknown purpose](unknown.md) | 1,172 | 492 | 206 | 34 |
-| **Total** | **4,292** | **3,056** | **2,138** | |
+| [Analytics, tracking & data brokers](tracking.md) | 185 | 183 | 129 | 9 |
+| [Parked / for-sale domains & parking services](parked.md) | 52 | 51 | 50 | 34 |
+| [Mainstream services (likely legitimate)](mainstream.md) | 202 | 202 | 180 | 1 |
+| [Unknown purpose](unknown.md) | 1,179 | 499 | 209 | 34 |
+| **Total** | **4,344** | **3,108** | **2,180** | |
 
 ## Does it still exist?
 
-- **3,056** domains are still registered, **1,144** are gone and **92** could not be determined.
-- **969** domains (22%) are also listed on at least one other public blocklist.
+- **3,108** domains are still registered, **1,144** are gone and **92** could not be determined.
+- **978** domains (22%) are also listed on at least one other public blocklist.
 
 | Status | Domains | Meaning |
 |---|---:|---|
-| Online | 2,020 | Resolves and a web server answers (any HTTP status). |
-| Parked | 118 | Online, but only shows a parking or for-sale page. |
-| No website | 234 | Resolves in DNS, but no web server answers. |
-| No address | 364 | Domain is registered, but has no web address (no A record). |
-| DNS error | 119 | The domain's DNS servers are broken (SERVFAIL). |
+| Online | 2,060 | Resolves and a web server answers (any HTTP status). |
+| Parked | 120 | Online, but only shows a parking or for-sale page. |
+| No website | 235 | Resolves in DNS, but no web server answers. |
+| No address | 372 | Domain is registered, but has no web address (no A record). |
+| DNS error | 120 | The domain's DNS servers are broken (SERVFAIL). |
 | Not resolving | 155 | Domain does not resolve (NXDOMAIN) but is still registered. |
 | Suspended | 138 | Registry or registrar put the domain on hold (usually an abuse takedown). |
 | Gone | 1,144 | Domain is not registered anymore (expired or deleted). Anyone could register it again. |
@@ -71,7 +72,7 @@ Each row in `domains.csv` has a `score_breakdown` column that lists which factor
 - **Medium**: hosting, shorteners, email platforms, consent managers and other popular domains.
 - **Low**: everything else. Blocking only stops the spam, scam or tracking.
 
-## High breakage risk (256)
+## High breakage risk (260)
 
 These are probably legitimate services. Blocking them can break normal sites or apps; review whether you want to keep them.
 
@@ -149,6 +150,7 @@ These are probably legitimate services. Blocking them can break normal sites or 
 | `sportradar.com` | Mainstream services (likely legitimate) | Sports data/betting technology company | 2745 |
 | `getpocket.com` | Mainstream services (likely legitimate) | Mozilla Pocket read-later service (discontinued) | 2802 |
 | `tuyaeu.com` | Mainstream services (likely legitimate) | Tuya IoT smart-home cloud (EU) | 2861 |
+| `google.com.sg` | Mainstream services (likely legitimate) | Google Singapore, abused as open redirect (like google.vu) | 2946 |
 | `imgix.net` | Abused hosting, CDN & infrastructure | Image CDN (imgix) | 2995 |
 | `intercomcdn.com` | Mainstream services (likely legitimate) | Intercom CDN | 3026 |
 | `drpc.org` | Mainstream services (likely legitimate) | dRPC blockchain RPC infrastructure | 3043 |
@@ -159,6 +161,7 @@ These are probably legitimate services. Blocking them can break normal sites or 
 | `wixstatic.com` | Abused hosting, CDN & infrastructure | Wix static asset CDN | 3293 |
 | `slack-edge.com` | Mainstream services (likely legitimate) | Slack static CDN | 3355 |
 | `ibytedtos.com` | Mainstream services (likely legitimate) | ByteDance/TikTok object-storage CDN | 3457 |
+| `awstrack.me` | Email marketing & mass-mail infrastructure | Amazon SES click/open tracking; also on Phishing.Database and StevenBlack | 3520 |
 | `judge.me` | Mainstream services (likely legitimate) | Shopify product reviews app (Judge.me) | 3614 |
 | `sanity.io` | Mainstream services (likely legitimate) | Headless CMS platform (Sanity) | 3635 |
 | `coindesk.com` | Mainstream services (likely legitimate) | CoinDesk crypto news | 3730 |
@@ -248,6 +251,8 @@ These are probably legitimate services. Blocking them can break normal sites or 
 | `legitscript.com` | Mainstream services (likely legitimate) | LegitScript merchant certification/monitoring service | 39732 |
 | `cookiepedia.co.uk` | Mainstream services (likely legitimate) | OneTrust cookie information site | 40748 |
 | `revenuehunt.com` | Mainstream services (likely legitimate) | Shopify product recommendation quiz app | 41180 |
+| `comm100.com` | Mainstream services (likely legitimate) | Live-chat / customer-service SaaS (Comm100); same kind as crisp.chat and tawk.to | 42119 |
+| `comm100.io` | Mainstream services (likely legitimate) | Comm100 live-chat infrastructure domain | 43107 |
 | `judicialwatch.org` | Mainstream services (likely legitimate) | US political watchdog org (Judicial Watch), mass mailer | 44067 |
 | `enjin.com` | Mainstream services (likely legitimate) | Enjin blockchain gaming platform | 44083 |
 | `redbutton.de` | Mainstream services (likely legitimate) | German HbbTV red-button TV platform | 45419 |
@@ -366,6 +371,7 @@ These are probably legitimate services. Blocking them can break normal sites or 
 | `bonhelth.live` | Fake shops & product scams | Health-named throwaway domain, placeholder | 75 | – |
 | `collectivequestioningcompartment.com` | Redirects, link tracking & cloaking | Random three-word ad redirect domain | 75 | BLP-ads, BLP-malware |
 | `dry-aging-meat.shop` | Fake shops & product scams | Throwaway shop domain | 75 | – |
+| `dupoin.co.id` | Investment, crypto & money scams | Indonesian forex/futures broker promoted in spam | 75 | – |
 | `ewallst.com` | Investment, crypto & money scams | Stock-promotion fake news site | 75 | – |
 | `get-derila.com` | Fake shops & product scams | Derila pillow dropship funnel | 75 | BLP-fraud, BLP-malware, RPiList-Malware, StevenBlack |
 | `get-matsato.com` | Fake shops & product scams | Matsato knife dropship funnel | 75 | BLP-malware |
@@ -377,7 +383,6 @@ These are probably legitimate services. Blocking them can break normal sites or 
 | `polyfill.io` | Malware, PUPs & tech-support scams | Polyfill.io CDN hijacked in 2024 supply-chain attack | 75 | BLP-ads, BLP-malware, RPiList-Malware |
 | `purefinds.site` | Fake shops & product scams | Likely fake shop/product funnel | 75 | – |
 | `smarttechsolutions.store` | Fake shops & product scams | Gadget webshop with 40% off promo, likely fake | 75 | – |
-| `techgenuiess.com` | Malware, PUPs & tech-support scams | Misspelled 'tech genius' name, likely tech-support/PUP scam | 75 | – |
 
 ## Sources
 

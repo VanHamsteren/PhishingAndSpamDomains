@@ -1,8 +1,8 @@
 # Investment, crypto & money scams
 
-61 domains · average threat score 64/100 · generated 2026-11-21
+62 domains · average threat score 65/100 · updated 2026-12-14
 
-Status: Online 13 · No website 3 · No address 2 · DNS error 3 · Not resolving 4 · Suspended 3 · Gone 33
+Status: Online 14 · No website 3 · No address 2 · DNS error 3 · Not resolving 4 · Suspended 3 · Gone 33
 
 [Back to overview](README.md) · columns are explained in the overview.
 
@@ -24,6 +24,7 @@ Status: Online 13 · No website 3 · No address 2 · DNS error 3 · Not resolvin
 | `cybermedfunds.com` | Likely money/funds scam, offline _(low confidence)_ | Gone | 55 | Low | – | – | – |
 | `digitaltradeclaim.com` | Trading-claim money scam, offline _(medium confidence)_ | Suspended | 80 | Low | 2025-06-04 | – | – |
 | `drkripto.care` | Crypto-themed scam page _(low confidence)_ | Online | 70 | Low | 2023-08-02 | – | – |
+| `dupoin.co.id` | Indonesian forex/futures broker promoted in spam _(medium confidence)_ | Online | 75 | Low | 2024-01-23 | – | – |
 | `ewallst.com` | Stock-promotion fake news site _(medium confidence)_ | Online | 75 | Low | 2025-09-16 | – | – |
 | `financare.net` | Likely finance/loan scam, offline _(low confidence)_ | Gone | 55 | Low | – | – | – |
 | `financegurugateway.click` | Finance-guru money scam, offline _(medium confidence)_ | Gone | 60 | Low | – | – | – |
