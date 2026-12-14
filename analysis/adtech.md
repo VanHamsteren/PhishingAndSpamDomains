@@ -1,6 +1,6 @@
 # Advertising networks & ad tech
 
-320 domains · average threat score 14/100 · generated 2026-11-21
+320 domains · average threat score 14/100 · updated 2026-12-14
 
 Status: Online 231 · Parked 2 · No website 19 · No address 55 · DNS error 3 · Not resolving 4 · Gone 6
 

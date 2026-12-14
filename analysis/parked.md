@@ -1,6 +1,6 @@
 # Parked / for-sale domains & parking services
 
-52 domains · average threat score 35/100 · generated 2026-11-21
+52 domains · average threat score 34/100 · updated 2026-12-14
 
 Status: Online 26 · Parked 24 · No address 1 · Not resolving 1
 
@@ -41,7 +41,7 @@ Status: Online 26 · Parked 24 · No address 1 · Not resolving 1
 | `parkmedier.nl` | Likely parking domain _(low confidence)_ | No address | 30 | Low | 2024-08-23 | – | – |
 | `powercommissions.com` | Parked affiliate-sounding domain _(medium confidence)_ | Parked | 35 | Low | 2025-07-28 | – | – |
 | `pxt.be` | For sale on Aftermarket.pl _(medium confidence)_ | Online | 30 | Low | – | – | – |
-| `quickthe.com` | Namecheap recently-registered parking page _(medium confidence)_ | Online | 40 | Low | 2025-12-01 | – | – |
+| `quickthe.com` | Namecheap recently-registered parking page _(medium confidence)_ | Online | 35 | Low | 2025-12-01 | – | – |
 | `redonas.com` | For sale on HugeDomains _(medium confidence)_ | Parked | 30 | Low | 2021-08-16 | – | www.hugedomains.com |
 | `rejrixe.com` | For-sale page, random name _(medium confidence)_ | Parked | 40 | Low | 2026-04-03 | – | – |
 | `remembember.com` | For sale on expireddomains listing | Online | 40 | Low | 2026-10-04 | – | expireddomains.com |

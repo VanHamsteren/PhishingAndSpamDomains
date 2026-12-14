@@ -1,8 +1,8 @@
 # Email marketing & mass-mail infrastructure
 
-53 domains · average threat score 18/100 · generated 2026-11-21
+54 domains · average threat score 18/100 · updated 2026-12-14
 
-Status: Online 43 · Parked 1 · No website 2 · No address 5 · Gone 2
+Status: Online 43 · Parked 1 · No website 2 · No address 6 · Gone 2
 
 [Back to overview](README.md) · columns are explained in the overview.
 
@@ -12,6 +12,7 @@ Status: Online 43 · Parked 1 · No website 2 · No address 5 · Gone 2
 | `acemlnc.com` | ActiveCampaign email link tracking | Online | 20 | Medium | 2015-09-17 | – | acemlnc.activehosted.com |
 | `as-list9.com` | AfterShip email/shipment link domain _(medium confidence)_ | Online | 30 | Medium | 2023-06-21 | – | www.aftership.com |
 | `attn.tv` | SMS/email marketing (Attentive) | Online | 10 | High | 2017-04-10 | 2 | www.attentive.com |
+| `awstrack.me` | Amazon SES click/open tracking; also on Phishing.Database and StevenBlack | No address | 20 | High | – | 7 | – |
 | `beefree.io` | Email template builder (Beefree) | Online | 20 | Medium | – | – | – |
 | `braze.com` | Customer engagement/email platform (Braze) _(medium confidence)_ | Online | 0 | High | 2000-01-19 | 3 | – |
 | `ckcdnassets.com` | ConvertKit (Kit) email asset CDN | No address | 15 | Medium | 2015-08-11 | – | – |

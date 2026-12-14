@@ -1,8 +1,8 @@
 # Compromised legitimate sites
 
-230 domains · average threat score 36/100 · generated 2026-11-21
+233 domains · average threat score 36/100 · updated 2026-12-14
 
-Status: Online 166 · Parked 6 · No website 15 · No address 5 · DNS error 4 · Not resolving 7 · Suspended 5 · Gone 22
+Status: Online 169 · Parked 6 · No website 15 · No address 5 · DNS error 4 · Not resolving 7 · Suspended 5 · Gone 22
 
 [Back to overview](README.md) · columns are explained in the overview.
 
@@ -90,6 +90,7 @@ Status: Online 166 · Parked 6 · No website 15 · No address 5 · DNS error 4 �
 | `etaigou.com` | Chinese SEO/web-building site, likely abused _(low confidence)_ | Online | 30 | Low | 2015-03-09 | – | – |
 | `expres.ar` | Argentine creative agency site abused _(medium confidence)_ | Online | 40 | Low | 2023-09-13 | – | – |
 | `extremecustoms.com` | US tire/wheel shop site, likely abused _(low confidence)_ | Online | 30 | Low | 2002-04-16 | – | – |
+| `fannansatiraq.com` | Old Iraqi artists domain (2010) now a "coming soon" spam cover _(medium confidence)_ | Online | 30 | Low | 2010-01-04 | – | – |
 | `farabi.my` | Malaysian personal coaching site, likely abused _(low confidence)_ | Online | 45 | Low | – | – | – |
 | `fccapital.com.au` | Australian asset-manager site, likely abused or cloned _(low confidence)_ | Online | 40 | Low | – | – | – |
 | `flanaganssolicitors.com` | Law-firm domain, re-registered/offline _(low confidence)_ | Suspended | 55 | Low | 2026-04-04 | – | – |
@@ -105,7 +106,7 @@ Status: Online 166 · Parked 6 · No website 15 · No address 5 · DNS error 4 �
 | `globalacademy-om.com` | Omani training academy site, likely compromised _(medium confidence)_ | Online | 40 | Low | 2022-01-24 | – | – |
 | `globallubparts.com` | Lubricant parts business site, likely compromised _(low confidence)_ | Online | 40 | Low | 2019-09-24 | – | – |
 | `golddrivein.com.br` | Brazilian business site, likely abused _(low confidence)_ | DNS error | 35 | Low | 2018-05-23 | – | – |
-| `golfworthington.com` | Golf club site, likely abused _(low confidence)_ | No website | 40 | Low | 2023-12-04 | – | – |
+| `golfworthington.com` | Golf club site, likely abused _(low confidence)_ | No website | 35 | Low | 2023-12-04 | – | – |
 | `grantmaskell.com` | Personal site, likely compromised _(low confidence)_ | Online | 30 | Low | 2014-08-01 | – | – |
 | `greatmindsspeechpathology.com` | Speech pathology practice site, likely compromised _(medium confidence)_ | Online | 30 | Low | 2014-12-13 | – | – |
 | `hawaiifilmcritics.org` | Film critics society site, likely compromised _(medium confidence)_ | Online | 30 | Low | 2012-12-12 | – | – |
@@ -175,6 +176,7 @@ Status: Online 166 · Parked 6 · No website 15 · No address 5 · DNS error 4 �
 | `pcdubai.com` | Dubai PC store site, likely abused _(low confidence)_ | Online | 30 | Low | 2003-03-11 | – | – |
 | `pchelp-24.com` | Japanese IT blog flagged malware _(low confidence)_ | Online | 45 | Low | 2009-05-18 | 1 | – |
 | `phunkmasterz.com` | Personal self-hosted site, likely abused _(low confidence)_ | Online | 30 | Low | 2004-07-09 | – | – |
+| `piccasus.co.th` | Thai business site, likely hacked _(low confidence)_ | Online | 40 | Low | 2020-11-11 | – | – |
 | `planeatec.com` | Digital marketing agency site, likely abused _(low confidence)_ | Online | 30 | Low | 2014-06-19 | – | – |
 | `pole-sud.fr` | Old French site likely abused as redirector _(low confidence)_ | Online | 30 | Low | 2004-04-06 | – | – |
 | `port82.net` | Personal tech blog domain (c0urier.net) likely abused _(low confidence)_ | Online | 30 | Low | 2013-08-25 | – | c0urier.net |
@@ -235,6 +237,7 @@ Status: Online 166 · Parked 6 · No website 15 · No address 5 · DNS error 4 �
 | `whale-pumps.co.uk` | UK pump brand domain, offline; likely abused _(low confidence)_ | Gone | 25 | Low | – | – | – |
 | `wingsforfreedom.us` | Nonprofit-style site, likely abused _(low confidence)_ | Online | 40 | Low | – | – | – |
 | `wodny-mir.ru` | Russian pool construction company site, likely abused _(medium confidence)_ | Online | 40 | Low | – | – | – |
+| `ws-optics.com` | Optics business site, likely hacked _(low confidence)_ | Online | 40 | Low | 2020-08-31 | – | – |
 | `yzlyh.com` | Xinjiang education company site, likely abused _(low confidence)_ | Online | 50 | Low | 2026-07-01 | – | – |
 | `zarlip.ir` | Iranian seafood webshop, likely abused _(low confidence)_ | Online | 40 | Low | – | – | – |
 | `zoodegranby.com` | Quebec zoo site, likely abused link _(low confidence)_ | Online | 30 | Low | 2000-06-29 | – | – |

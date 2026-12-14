@@ -1,6 +1,6 @@
 # Fake shops & product scams
 
-203 domains · average threat score 58/100 · generated 2026-11-21
+203 domains · average threat score 58/100 · updated 2026-12-14
 
 Status: Online 69 · Parked 3 · No website 8 · No address 5 · DNS error 3 · Not resolving 18 · Suspended 8 · Gone 89
 
@@ -89,7 +89,7 @@ Status: Online 69 · Parked 3 · No website 8 · No address 5 · DNS error 3 · 
 | `getactivshape.com` | Likely diet/shape product funnel _(medium confidence)_ | Online | 65 | Low | 2025-03-09 | – | – |
 | `getderilapillow.com` | Derila pillow dropship funnel | Suspended | 75 | Low | 2026-07-18 | – | – |
 | `getnuubu.com` | Nuubu detox foot patch funnel | Online | 75 | Low | 2020-10-12 | 1 | – |
-| `gettrufullcbd.com` | TruFull CBD gummies funnel | Online | 70 | Low | 2025-12-05 | – | – |
+| `gettrufullcbd.com` | TruFull CBD gummies funnel | Online | 65 | Low | 2025-12-05 | – | – |
 | `guggul.fr` | French fat-burner supplement funnel (Guggul) | Online | 60 | Low | 2018-05-08 | – | – |
 | `gumitide.com` | Metabolism supplement funnel | Online | 70 | Low | 2026-04-23 | – | – |
 | `harpersfootware.com` | Likely fake footwear shop _(low confidence)_ | Parked | 60 | Low | 2021-03-15 | – | – |
@@ -201,7 +201,7 @@ Status: Online 69 · Parked 3 · No website 8 · No address 5 · DNS error 3 · 
 | `vitalbloom.info` | Health-product funnel name, offline _(low confidence)_ | Gone | 50 | Low | – | – | – |
 | `vitaliqs.com` | Wix-built health product site, recently registered _(medium confidence)_ | Online | 70 | Low | 2026-02-21 | – | – |
 | `vitalityessentials.online` | Health-product funnel name, offline _(low confidence)_ | Gone | 50 | Low | – | – | – |
-| `vuurwerkplaneet.nl` | Dutch fireworks shop name, unresolvable _(low confidence)_ | DNS error | 65 | Low | 2025-12-10 | – | – |
+| `vuurwerkplaneet.nl` | Dutch fireworks shop name, unresolvable _(low confidence)_ | DNS error | 60 | Low | 2025-12-10 | – | – |
 | `wear-prodct.com` | Misspelled product shop domain, offline _(low confidence)_ | Gone | 45 | Low | – | – | – |
 | `weedroom.shop` | Throwaway .shop, offline _(low confidence)_ | Suspended | 80 | Low | 2026-01-12 | – | – |
 | `wellnesshaven.space` | Wellness-product funnel name, offline _(low confidence)_ | Gone | 50 | Low | – | – | – |

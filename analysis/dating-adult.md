@@ -1,8 +1,8 @@
 # Dating & adult
 
-73 domains · average threat score 42/100 · generated 2026-11-21
+74 domains · average threat score 42/100 · updated 2026-12-14
 
-Status: Online 42 · Parked 2 · No website 2 · No address 7 · DNS error 1 · Not resolving 2 · Suspended 2 · Gone 15
+Status: Online 42 · Parked 2 · No website 2 · No address 8 · DNS error 1 · Not resolving 2 · Suspended 2 · Gone 15
 
 [Back to overview](README.md) · columns are explained in the overview.
 
@@ -10,6 +10,7 @@ Status: Online 42 · Parked 2 · No website 2 · No address 7 · DNS error 1 · 
 |---|---|---|---:|---|---|---|---|
 | `adultwebmasternet.com` | Adult traffic network (TubeTraffic) | Online | 35 | Low | 2002-12-01 | 1 | tubetraffic.com |
 | `ageverif.com` | Age-verification service for adult sites _(medium confidence)_ | Online | 35 | Low | 2020-12-11 | – | – |
+| `bakirkoy-escort.net` | Turkish escort spam site | No address | 50 | Low | 2026-08-09 | – | – |
 | `bebopstation.com` | Dutch adult/dating age-gate page | Online | 45 | Low | 2020-03-12 | – | – |
 | `bestofood.online` | Turkish escort spam on repurposed domain | Online | 60 | Low | 2026-09-23 | – | – |
 | `bigdate.my` | Dating-named domain, offline _(medium confidence)_ | Not resolving | 45 | Low | – | – | – |
@@ -45,7 +46,7 @@ Status: Online 42 · Parked 2 · No website 2 · No address 7 · DNS error 1 · 
 | `letop18plus.com` | Adult 18+ site, offline _(medium confidence)_ | Gone | 30 | Low | – | – | – |
 | `loconto.net` | Bangalore escort site | Online | 45 | Low | 2017-05-21 | – | – |
 | `magsrv.com` | ExoClick adult ad network server _(medium confidence)_ | No address | 30 | Low | 2023-08-01 | 4 | – |
-| `matchmeetzone.biz` | Dutch dating age-verification funnel | Online | 60 | Low | 2025-11-21 | – | – |
+| `matchmeetzone.biz` | Dutch dating age-verification funnel | Online | 55 | Low | 2025-11-21 | – | – |
 | `meeteria.com` | Likely dating site domain _(low confidence)_ | Parked | 55 | Low | 2026-05-21 | – | – |
 | `meetrussianlady.com` | Russian brides dating site | Online | 45 | Low | 2017-05-10 | – | – |
 | `meetukrainianwomen.com` | Ukrainian brides dating site | No address | 40 | Low | 2022-06-15 | – | – |
@@ -65,7 +66,7 @@ Status: Online 42 · Parked 2 · No website 2 · No address 7 · DNS error 1 · 
 | `stripchat.com` | Adult webcam site (Stripchat) | Online | 15 | Medium | 2006-02-13 | 1 | – |
 | `strolltolove.space` | Dating spam domain, offline _(medium confidence)_ | Gone | 35 | Low | – | – | – |
 | `strpst.com` | Stripchat static/CDN domain _(medium confidence)_ | No address | 20 | Medium | 2021-05-31 | – | – |
-| `sugar-b.com` | Likely sugar-dating domain, default page _(low confidence)_ | Online | 55 | Low | 2025-12-01 | – | – |
+| `sugar-b.com` | Likely sugar-dating domain, default page _(low confidence)_ | Online | 50 | Low | 2025-12-01 | – | – |
 | `sw33tclick.com` | Leetspeak 'sweet click' redirector, likely dating offers _(low confidence)_ | Online | 55 | Low | 2026-02-24 | – | – |
 | `sweetromancedates.life` | Dating spam domain | Gone | 35 | Low | – | – | – |
 | `tantaly.com` | Sex doll shop (Tantaly) _(medium confidence)_ | Online | 45 | Low | 2019-08-06 | – | – |
