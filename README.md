@@ -15,4 +15,4 @@ Want to know why a domain is on the list? The [analysis](analysis/README.md) gro
 
 Stay safe, the internet is a really bad place to hang out.
 
-Last update: Aug. 7 2026
+Last update: Dec. 14 2026
